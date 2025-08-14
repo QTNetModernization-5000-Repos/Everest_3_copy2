@@ -1,6 +1,22 @@
 using System;
-using Fuji;
-using Matterhorn;
+
+// Implementation of the required libraries
+class FujiLibrary
+{
+    public bool Check(string str)
+    {
+        return str == "fuji";
+    }
+}
+
+class MatterhornLibrary
+{
+    public bool Check(string str)
+    {
+        return str == "matterhorn";
+    }
+}
+
 class Everest{
 
     public static bool Check(string str)
